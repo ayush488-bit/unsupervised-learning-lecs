@@ -1,0 +1,17 @@
+# Python dependencies for Unsupervised Learning Animations
+
+# Core animation library
+manim>=0.18.0
+
+# For static visualizations (demo)
+matplotlib>=3.5.0
+numpy>=1.21.0
+
+# Optional: Enhanced features
+scipy>=1.7.0          # For PCA and statistical functions
+pandas>=1.3.0         # For data handling
+seaborn>=0.11.0       # For statistical visualizations
+
+# Optional: Jupyter support
+jupyter>=1.0.0
+ipywidgets>=7.6.0
